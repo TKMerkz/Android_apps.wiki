@@ -35,23 +35,23 @@ This is where all the content should be displayed. Flow offer a variety of diffe
 
 ## Section brake down:
 ### Live view:
-·	Shows new releases 
-·	Users can watch videos such as music video and another video related 
-·	Scroll up and down 
-·	Press buttons and images 
+*	Shows new releases 
+*	Users can watch videos such as music video and another video related 
+*	Scroll up and down 
+*	Press buttons and images 
 ### admin side:
-·	being able to make a new service, such as photo shoots and album covers.
-·	view all appointment 
-·	manage all appointments 
-·	view made appointments 
-·	making private appointments that only the admin and certain clients can see. 
-·	client list (list of all user who have booked) [name, surname, email]
+*	being able to make a new service, such as photo shoots and album covers.
+*	view all appointment 
+*	manage all appointments 
+*	view made appointments 
+*	making private appointments that only the admin and certain clients can see. 
+*	client list (list of all user who have booked) [name, surname, email]
 ### Booking system section:
-·	when booking a session user will be able to book different sessions and add addition on (mixing only, gold, silver bronze package)
-·	booking much be made 24 hrs in advance and no more than 6 months 
-·	cancelling or modification to appointment need to be made 48 hrs
-·	produces to be able to change workday time manually if needed. 
-·	taking payment and charging for work.
+*	when booking a session user will be able to book different sessions and add addition on (mixing only, gold, silver bronze package)
+*	booking much be made 24 hrs in advance and no more than 6 months 
+*	cancelling or modification to appointment need to be made 48 hrs
+*	produces to be able to change workday time manually if needed. 
+*	taking payment and charging for work.
 1.	Booking notes:
 a.	add extra time while in current session.
 b.	add extra time while booking session.
@@ -60,35 +60,35 @@ d.	colour changing for times booked.
 e.	Sessions can be blocked have to be 2 hrs min.
 f.	notification of 2 day booking cancellation/edits to be made
  
-## --What are the business hours of flow?
+## What are the business hours of flow?
  
 ### Unit test:
 ****System functionality:
-·	Storage of user accounts to database 
-·	Storage of music and other audio sample material 
-·	Images stored can be displayed 
-·	Database connection
-·	Text can be retrieved and stored to the data base 
-·	Layout and placement of wedges and icons are loaded and placed correctly 
+*	Storage of user accounts to database 
+*	Storage of music and other audio sample material 
+*	Images stored can be displayed 
+*	Database connection
+*	Text can be retrieved and stored to the data base 
+*	Layout and placement of wedges and icons are loaded and placed correctly 
 ****Navigation 
-·	Slid show for showcase section can retrieve different image
-·	Users can the side menu for navigation to different activities 
-·	Navigation take user to required activity 
-·	Tab menu changes as the user swipes left and right 
+*	Slid show for showcase section can retrieve different image
+*	Users can the side menu for navigation to different activities 
+*	Navigation take user to required activity 
+*	Tab menu changes as the user swipes left and right 
 ****User entry:
-·	Users can enter alphanumerical characters into the field entry 
-·	Validation and /or verification within data entry points are accurate (including upper- and lower-case checks)
-·	Save the user data to the data base 
-·	The user data can be retrieved from the database 
+*	Users can enter alphanumerical characters into the field entry 
+*	Validation and /or verification within data entry points are accurate (including upper- and lower-case checks)
+*	Save the user data to the data base 
+*	The user data can be retrieved from the database 
  
 ****Functionality unit test 
-·	Creating an account 
-·	Login into an account 
-·	Scroll up and down 
-·	Click a button 
-·	Home screen loads in 
-·	Videos can be played 
-·	Application loads on execution request 
+*	Creating an account 
+*	Login into an account 
+*	Scroll up and down 
+*	Click a button 
+*	Home screen loads in 
+*	Videos can be played 
+*	Application loads on execution request 
  
 ## Function Requirements [USER STORY]
 1.	Appointments MUST be private (only admin and appointee should see booked appointment) [VIEW APPOINTMENTS]
