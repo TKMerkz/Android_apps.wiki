@@ -4,7 +4,7 @@ Flow log report
 ## Quick brief
 The client would like a booking and showcase app for their production studio business. The studio business has several moving parts; from video making and editing to making and producing music. Flow is a growing business and an app is the next step.
  
-****Starting place with the app
+****  Starting place with the app ****
 -	There should be three flows of the application: Booking, Gallery and content.
 
 ### On Gallery: 
@@ -64,7 +64,7 @@ f.	notification of 2 day booking cancellation/edits to be made
  
 ### Unit test:
 
-**** System functionality:
+**** System functionality ****
 *	Storage of user accounts to database 
 *	Storage of music and other audio sample material 
 *	Images stored can be displayed 
@@ -72,13 +72,13 @@ f.	notification of 2 day booking cancellation/edits to be made
 *	Text can be retrieved and stored to the data base 
 *	Layout and placement of wedges and icons are loaded and placed correctly 
 
-**** Navigation 
+**** Navigation ****
 *	Slid show for showcase section can retrieve different image
 *	Users can the side menu for navigation to different activities 
 *	Navigation take user to required activity 
 *	Tab menu changes as the user swipes left and right 
 
-**** User entry:
+**** User entry ****
 *	Users can enter alphanumerical characters into the field entry 
 *	Validation and /or verification within data entry points are accurate (including upper- and lower-case checks)
 *	Save the user data to the data base 
