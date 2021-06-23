@@ -63,6 +63,7 @@ f.	notification of 2 day booking cancellation/edits to be made
 ## What are the business hours of flow?
  
 ### Unit test:
+
 ****System functionality:
 *	Storage of user accounts to database 
 *	Storage of music and other audio sample material 
@@ -70,11 +71,13 @@ f.	notification of 2 day booking cancellation/edits to be made
 *	Database connection
 *	Text can be retrieved and stored to the data base 
 *	Layout and placement of wedges and icons are loaded and placed correctly 
+
 ****Navigation 
 *	Slid show for showcase section can retrieve different image
 *	Users can the side menu for navigation to different activities 
 *	Navigation take user to required activity 
 *	Tab menu changes as the user swipes left and right 
+
 ****User entry:
 *	Users can enter alphanumerical characters into the field entry 
 *	Validation and /or verification within data entry points are accurate (including upper- and lower-case checks)
@@ -82,6 +85,7 @@ f.	notification of 2 day booking cancellation/edits to be made
 *	The user data can be retrieved from the database 
  
 ****Functionality unit test 
+
 *	Creating an account 
 *	Login into an account 
 *	Scroll up and down 
