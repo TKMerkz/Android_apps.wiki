@@ -84,7 +84,7 @@ f.	notification of 2 day booking cancellation/edits to be made
 *	Save the user data to the data base 
 *	The user data can be retrieved from the database 
  
-**** Functionality unit test 
+**** Functionality unit test ****
 
 *	Creating an account 
 *	Login into an account 
